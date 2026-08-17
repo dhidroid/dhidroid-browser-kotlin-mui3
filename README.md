@@ -44,7 +44,7 @@ A modern, fast, and secure Android web browser built with **GeckoView** and **Je
 ### Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-repo/DhidroidBrowser.git
+   git clone https://github.com/dhidroid/DhidroidBrowser.git
    ```
 2. Open the project in Android Studio.
 3. Sync Gradle and build the project.
